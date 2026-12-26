@@ -9,6 +9,6 @@ This changelog records public product releases. It does not disclose private imp
 - Initial public distribution repository prepared.
 - Public documentation structure established.
 
-## SID V1.0
+## SID V1.8
 
 Release status: see [GitHub Releases](../../releases). This heading does not itself indicate that a downloadable release is available.
