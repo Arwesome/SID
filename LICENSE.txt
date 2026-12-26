@@ -3,10 +3,27 @@ SID — Sovereign Intelligence Daemon
 Copyright (c) 2026 Josué Ocañas Chávez.
 All Rights Reserved.
 
-No license is granted to use, modify, reproduce,
-distribute, sublicense, or create derivative works
-from this software without prior written permission
-from the copyright holder.
+SID is proprietary software. No permission is granted to use, execute, copy, modify, adapt, distribute, sublicense, publish, commercially exploit, or create derivative works from SID except to the extent expressly authorized by a separate written license issued by the rights holder.
 
-For licensing inquiries, contact:
+ACCEPTABLE USE
+
+SID and its integrations may be used only on systems and networks owned by the user or for which the user has explicit authorization to conduct testing.
+
+Any use of SID or its integrations, including workflows involving a Kali Linux virtual machine in VirtualBox, to attack, gain unauthorized access to, disrupt, or interfere with systems or networks outside an authorized testing environment is prohibited.
+
+Kali Linux and VirtualBox are legitimate tools. Their installation or ordinary use is not, by itself, a violation. This condition addresses unauthorized activity performed using SID or its integrations.
+
+LICENSE SUSPENSION AND REVOCATION
+
+A substantiated violation of the acceptable-use condition is a material breach of the applicable SID license. Subject to the terms of the applicable license and governing law, the rights holder may suspend access and permanently revoke the violator's license. Following revocation, the user must stop all use of SID and comply with any applicable return or deletion obligations stated in the signed license. Revocation does not remove rights that cannot legally be waived or restricted.
+
+THIRD-PARTY COMPONENTS
+
+This notice does not change the licenses or terms applicable to third-party software, models, model weights, libraries, or other components included with or used by SID. Those components remain subject to their respective terms.
+
+LICENSING CONTACT
+
+For licensing requests, contact:
 developers@devjosue.dev
+
+This notice is a repository-level summary and is not a substitute for the complete end-user license agreement or a separately signed license. The rights holder, any distribution authorization, and the enforceable terms must be confirmed in the applicable legal documents.
