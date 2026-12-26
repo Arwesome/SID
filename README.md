@@ -1,32 +1,64 @@
 # SID — Sovereign Intelligence Daemon
 
-**Official distribution repository for SID.**
+**Official public hub for SID by Arwesome.**
 
-SID is an independently developed AI assistant for Windows, designed to support local inference and a modular desktop workflow.
+SID is an independently developed AI assistant for Windows, designed around local inference and a modular desktop workflow.
 
-> **Repository purpose:** public product information, user documentation, security notices, contributor information, and official release downloads. This repository does not contain SID's private source code.
+<p align="center">
+  <a href="https://github.com/Arwesome/SID/stargazers"><img src="https://img.shields.io/github/stars/Arwesome/SID?style=for-the-badge&logo=github&label=Stars" alt="GitHub stars"></a>
+  <a href="https://github.com/Arwesome/SID/releases"><img src="https://img.shields.io/github/downloads/Arwesome/SID/total?style=for-the-badge&label=Downloads" alt="Total downloads"></a>
+  <a href="https://github.com/Arwesome/SID/graphs/contributors"><img src="https://img.shields.io/github/contributors/Arwesome/SID?style=for-the-badge&label=Contributors" alt="Contributors"></a>
+  <a href="https://github.com/Arwesome/SID/releases/latest"><img src="https://img.shields.io/github/v/release/Arwesome/SID?style=for-the-badge&label=Latest%20release" alt="Latest release"></a>
+</p>
 
-## Overview
+> **Repository purpose:** discover SID, follow its development, find official downloads, and apply to collaborate. SID's private source code is not published here.
 
-SID brings together a desktop dashboard and command-line interface with an extensible assistant workflow.
-
-Project capabilities include:
+## What SID offers
 
 - Local inference with supported GGUF models.
-- Dashboard and CLI interfaces.
+- Desktop dashboard and command-line interface.
 - Memory and tool integrations.
 - Permission-aware execution modes: Auto, Plan, and Confirm.
 - CPU inference support; compatible CUDA hardware can provide acceleration.
 
-Feature availability and compatibility can vary by release. Consult the documentation and the notes attached to each release.
+Features, supported models, and compatibility vary by release. The exact release notes take precedence over general documentation.
 
-## Downloads
+## Get SID
 
-Official installers and release notes will be published in [GitHub Releases](../../releases).
+**[View official releases and downloads](https://github.com/Arwesome/SID/releases)**
 
-Only download SID from this repository or another distribution channel explicitly announced by the project.
+Download SID only from this repository or another distribution channel explicitly announced by Arwesome. If no release asset is listed, a public installer is not yet available.
 
-**No public release is announced by this README alone.** Check the Releases page for an available, current version.
+Before installing:
+1. Read the release notes and applicable license.
+2. Check the system requirements for that version.
+3. Verify the SHA-256 checksum when one is provided.
+
+## Help SID reach more people
+
+If you find SID interesting or useful:
+
+- **Star the repository** to help more developers discover the project.
+- **Share the repository** with people interested in local AI, Windows software, and developer tools.
+- **Watch the repository** to follow releases and project updates.
+- **Try an official release** and report reproducible issues without including secrets or private data.
+
+Stars and downloads are voluntary signals of interest; please do not create artificial or misleading activity.
+
+## Collaborate with Arwesome
+
+We are interested in meeting technically capable collaborators for SID and other Arwesome projects.
+
+This is a **collaboration application process**, not an open-source contribution program. The public repository does not provide access to private source code, and unsolicited code submissions or pull requests are not authorized.
+
+To apply, email **developers@devjosue.dev** with the subject `SID Contributor Application`. Include:
+- Your technical interests and the areas where you could contribute.
+- At least one example of your own intermediate or advanced work in **Python** or **Docker/containerization**.
+- A public repository, code sample, demonstration, or concise technical explanation.
+
+Applications are reviewed for technical fit and current project needs. Any collaboration, private access, responsibilities, confidentiality, and intellectual-property terms must be agreed in writing before work begins. Applying does not guarantee acceptance, employment, compensation, or repository access.
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the full process.
 
 ## Documentation
 
@@ -37,11 +69,11 @@ Only download SID from this repository or another distribution channel explicitl
 - [Changelog](CHANGELOG.md)
 - [Security policy](SECURITY.md)
 - [Support](SUPPORT.md)
-- [Contributor applications](CONTRIBUTING.md)
+- [Collaboration applications](CONTRIBUTING.md)
 
 ## Licensing and source availability
 
-SID is proprietary software. This repository is intended for public product information, documentation, and authorized distribution; it does not grant general permission to use, modify, redistribute, reverse engineer, or create derivative works from SID.
+SID is proprietary software. This repository is intended for public product information, documentation, collaboration applications, and authorized distribution. It does not grant general permission to use, modify, redistribute, reverse engineer, or create derivative works from SID.
 
 Unless a separate written license expressly grants permission, all rights in SID and the project materials remain reserved to their respective rights holders. Third-party components remain subject to their own licenses.
 
@@ -53,9 +85,9 @@ For licensing inquiries, contact **developers@devjosue.dev**.
 
 SID and its integrations must be used only on systems and networks that you own or are explicitly authorized to test.
 
-In particular, any Kali Linux virtual machine used through VirtualBox with SID must remain within an isolated, authorized testing environment. Using SID, its integrations, or its Kali/VirtualBox workflows to attack, access, disrupt, scan without authorization, or otherwise interfere with systems or networks outside an authorized testing environment is prohibited.
+Any Kali Linux virtual machine used through VirtualBox with SID must remain within an isolated, authorized testing environment. Using SID, its integrations, or its Kali/VirtualBox workflows to attack, access, disrupt, scan without authorization, or otherwise interfere with systems or networks outside an authorized testing environment is prohibited.
 
-A substantiated violation of this acceptable-use condition is a material breach of the applicable SID license. Subject to the license terms and applicable law, the rights holder may immediately suspend access and permanently revoke the violator's SID license. A revoked license does not authorize continued use, and any required cessation or deletion of copies will be governed by the applicable license and law.
+A substantiated violation of this acceptable-use condition is a material breach of the applicable SID license. Subject to the license terms and applicable law, the rights holder may suspend access and permanently revoke the violator's SID license. A revoked license does not authorize continued use, and any required cessation or deletion of copies will be governed by the applicable license and law.
 
 Kali Linux and VirtualBox are legitimate tools; their possession or ordinary use is not prohibited by this policy. The restriction concerns unauthorized activity.
 
@@ -67,4 +99,4 @@ For product questions and troubleshooting, see [SUPPORT.md](SUPPORT.md).
 
 ---
 
-SID — Sovereign Intelligence Daemon.
+SID — Sovereign Intelligence Daemon · Arwesome
