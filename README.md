@@ -120,13 +120,21 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full process.
 
 ## Licensing and source availability
 
-SID is proprietary software. This repository is intended for public product information, documentation, collaboration applications, and authorized distribution. It does not grant general permission to use, modify, redistribute, reverse engineer, or create derivative works from SID.
+SID is proprietary software. **Personal, non-commercial use is permitted** for the individual who has obtained SID through an official distribution channel and complies with the applicable license and activation requirements. This includes installing and using SID for personal learning, evaluation, and private projects.
 
-Unless a separate written license expressly grants permission, all rights in SID and the project materials remain reserved to their respective rights holders. Third-party components remain subject to their own licenses.
+**Personal use does not grant the right to sell, commercially distribute, sublicense, rent, bundle, publish copies of, or offer SID (or modified or repackaged versions of SID) as your own product or service.** You may not redistribute the installer, binaries, license files, activation tokens, or other SID release materials without prior written authorization from the rights holder.
 
-The installer and other release assets may be distributed under separate terms. Read the applicable license and notices before installing or using a release.
+If you want to share SID with someone else, **share only the link to this official repository**:
 
-For licensing inquiries, contact **developers@devjosue.dev**.
+https://github.com/Arwesome/SID
+
+This allows others to obtain SID from the official source and review the current release and license terms. Do not upload SID files to other websites, repositories, file hosts, or distribution platforms, and do not create unofficial mirrors.
+
+Any commercial use, resale, redistribution, sublicensing, bundling, or third-party distribution requires prior written permission from the rights holder. Contact **developers@devjosue.dev** to request authorization.
+
+The private source code is not published in this repository. No permission is granted to copy, modify, reverse engineer, create derivative works from, or redistribute SID's proprietary source code or components, except where a separate written agreement or applicable law expressly permits it. Third-party components remain subject to their own licenses.
+
+The installer and other release assets may be distributed under separate terms. Read the applicable license and notices before installing or using a release. If there is any conflict, the applicable signed or accompanying SID license agreement controls.
 
 ## Acceptable use and security
 
