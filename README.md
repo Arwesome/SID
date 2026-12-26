@@ -8,7 +8,7 @@ SID is an independently developed AI assistant for Windows, designed around loca
   <a href="https://github.com/Arwesome/SID/stargazers"><img src="https://img.shields.io/github/stars/Arwesome/SID?style=for-the-badge&logo=github&label=Stars" alt="GitHub stars"></a>
   <a href="https://github.com/Arwesome/SID/releases"><img src="https://img.shields.io/github/downloads/Arwesome/SID/total?style=for-the-badge&label=Downloads" alt="Total downloads"></a>
   <a href="https://github.com/Arwesome/SID/graphs/contributors"><img src="https://img.shields.io/github/contributors/Arwesome/SID?style=for-the-badge&label=Contributors" alt="Contributors"></a>
-  <a href="https://github.com/Arwesome/SID/releases/"><img src="https://img.shields.io/github/v/release/Arwesome/SID?style=for-the-badge&label=Latest%20release" alt="Latest release"></a>
+  <a href="https://github.com/Arwesome/SID/releases/latest"><img src="https://img.shields.io/github/v/release/Arwesome/SID?style=for-the-badge&label=Latest%20release" alt="Latest release"></a>
 </p>
 
 > **Repository purpose:** discover SID, follow its development, find official downloads, and apply to collaborate. SID's private source code is not published here.
@@ -25,9 +25,11 @@ Features, supported models, and compatibility vary by release. The exact release
 
 ## Get SID
 
-**[View official releases and downloads](https://github.com/Arwesome/SID/releases)**
+**[Download the latest SID release](https://github.com/Arwesome/SID/releases/latest)**  
 
-Download SID only from this repository or another distribution channel explicitly announced by Arwesome. If no release asset is listed, a public installer is not yet available.
+The latest published version and its installer are listed on the official Releases page.
+
+Download SID only from this repository or another distribution channel explicitly announced by Arwesome. Download only the installer attached to the latest published release.
 
 Before installing:
 1. Read the release notes and applicable license.
