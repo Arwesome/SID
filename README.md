@@ -8,7 +8,7 @@ SID is an independently developed AI assistant for Windows, designed around loca
   <a href="https://github.com/Arwesome/SID/stargazers"><img src="https://img.shields.io/github/stars/Arwesome/SID?style=for-the-badge&logo=github&label=Stars" alt="GitHub stars"></a>
   <a href="https://github.com/Arwesome/SID/releases"><img src="https://img.shields.io/github/downloads/Arwesome/SID/total?style=for-the-badge&label=Downloads" alt="Total downloads"></a>
   <a href="https://github.com/Arwesome/SID/graphs/contributors"><img src="https://img.shields.io/github/contributors/Arwesome/SID?style=for-the-badge&label=Contributors" alt="Contributors"></a>
-  <a href="https://github.com/Arwesome/SID/releases/latest"><img src="https://img.shields.io/github/v/release/Arwesome/SID?style=for-the-badge&label=Latest%20release" alt="Latest release"></a>
+  <a href="https://github.com/Arwesome/SID/releases/"><img src="https://img.shields.io/github/v/release/Arwesome/SID?style=for-the-badge&label=Latest%20release" alt="Latest release"></a>
 </p>
 
 > **Repository purpose:** discover SID, follow its development, find official downloads, and apply to collaborate. SID's private source code is not published here.
