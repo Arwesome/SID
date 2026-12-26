@@ -3,7 +3,25 @@ SID — Sovereign Intelligence Daemon
 Copyright (c) 2026 Josué Ocañas Chávez.
 All Rights Reserved.
 
-SID is proprietary software. No permission is granted to use, execute, copy, modify, adapt, distribute, sublicense, publish, commercially exploit, or create derivative works from SID except to the extent expressly authorized by a separate written license issued by the rights holder.
+PERSONAL-USE LICENSE
+
+Subject to this notice and any applicable activation requirements, the rights holder grants the individual who lawfully obtains SID from the official repository a limited, non-exclusive, non-transferable, revocable permission to install and use SID for personal, private, non-commercial purposes, including learning, evaluation, and private projects.
+
+This permission is limited to personal use. It does not grant permission to sell, rent, lease, sublicense, commercially exploit, bundle, or offer SID (or any part of it) as a product or service.
+
+REDISTRIBUTION AND SHARING
+
+You may share the URL of the official SID repository so that others can obtain SID from its official source:
+
+https://github.com/Arwesome/SID
+
+You may not, without prior written authorization from the rights holder, copy, upload, publish, mirror, transmit, redistribute, or otherwise provide SID or copies of its installers, executables, binaries, updates, release packages, documentation, or other distribution materials through any other repository, website, file host, or distribution channel.
+
+You may not present SID, whether modified or unmodified, as your own product, nor sell, sublicense, bundle, or distribute it to third parties.
+
+SOURCE CODE AND OWNERSHIP
+
+SID is proprietary software. All rights not expressly granted in writing are reserved by the rights holder. This notice does not grant access to unpublished source code or permission to copy, modify, adapt, reverse engineer, decompile, or create derivative works from SID, except to the extent such restriction is prohibited by applicable law.
 
 ACCEPTABLE USE
 
@@ -15,15 +33,17 @@ Kali Linux and VirtualBox are legitimate tools. Their installation or ordinary u
 
 LICENSE SUSPENSION AND REVOCATION
 
-A substantiated violation of the acceptable-use condition is a material breach of the applicable SID license. Subject to the terms of the applicable license and governing law, the rights holder may suspend access and permanently revoke the violator's license. Following revocation, the user must stop all use of SID and comply with any applicable return or deletion obligations stated in the signed license. Revocation does not remove rights that cannot legally be waived or restricted.
+A substantiated violation of the applicable SID license is a material breach. Subject to the applicable license and governing law, the rights holder may suspend access or revoke the user's license. Following termination or revocation, the user must stop using SID and comply with any applicable return or deletion obligations. Nothing in this notice removes rights that cannot legally be waived or restricted.
 
 THIRD-PARTY COMPONENTS
 
 This notice does not change the licenses or terms applicable to third-party software, models, model weights, libraries, or other components included with or used by SID. Those components remain subject to their respective terms.
 
-LICENSING CONTACT
+COMMERCIAL PERMISSION AND LICENSING CONTACT
+
+Any commercial use, resale, sublicensing, bundling, or redistribution requires prior written authorization from the rights holder. A request or conversation does not itself grant permission; authorization must be expressly provided in writing.
 
 For licensing requests, contact:
 developers@devjosue.dev
 
-This notice is a repository-level summary and is not a substitute for the complete end-user license agreement or a separately signed license. The rights holder, any distribution authorization, and the enforceable terms must be confirmed in the applicable legal documents.
+This notice describes the permissions granted for SID by its rights holder. It should be read together with any applicable end-user license agreement and third-party notices. If a separate written license expressly grants additional permissions, that written license controls to the extent of the grant.
