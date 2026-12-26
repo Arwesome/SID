@@ -1,49 +1,62 @@
-SID — Sovereign Intelligence Daemon
+SID — SOVEREIGN INTELLIGENCE DAEMON
+PROPRIETARY SOFTWARE — PERSONAL-USE LICENSE
 
-Copyright (c) 2026 Josué Ocañas Chávez.
-All Rights Reserved.
+Copyright © 2026 Josué Ocañas Chávez. All rights reserved.
 
-PERSONAL-USE LICENSE
+1. DEFINITIONS
 
-Subject to this notice and any applicable activation requirements, the rights holder grants the individual who lawfully obtains SID from the official repository a limited, non-exclusive, non-transferable, revocable permission to install and use SID for personal, private, non-commercial purposes, including learning, evaluation, and private projects.
+“SID” means the Sovereign Intelligence Daemon software, including its associated components and official distribution materials made available by the rights holder, except for third-party components governed by their own license terms.
 
-This permission is limited to personal use. It does not grant permission to sell, rent, lease, sublicense, commercially exploit, bundle, or offer SID (or any part of it) as a product or service.
+“Rights Holder” means Josué Ocañas Chávez, the owner of the rights in SID.
 
-REDISTRIBUTION AND SHARING
+2. LIMITED PERSONAL-USE GRANT
 
-You may share the URL of the official SID repository so that others can obtain SID from its official source:
+Subject to this license and any applicable activation requirements, the Rights Holder grants each individual who lawfully obtains SID from the official repository a limited, non-exclusive, non-transferable, revocable license to install and use SID solely for personal, private, and non-commercial purposes, including learning, evaluation, and private projects.
+
+This grant is strictly for personal use. It does not authorize commercial use or permit SID to be sold, rented, leased, sublicensed, bundled, commercially exploited, or offered to any third party as a product or service.
+
+3. OFFICIAL SOURCE AND REDISTRIBUTION
+
+The only permitted way to share SID with others is to share the URL of its official repository:
 
 https://github.com/Arwesome/SID
 
-You may not, without prior written authorization from the rights holder, copy, upload, publish, mirror, transmit, redistribute, or otherwise provide SID or copies of its installers, executables, binaries, updates, release packages, documentation, or other distribution materials through any other repository, website, file host, or distribution channel.
+Users must obtain SID directly from that repository. Without the Rights Holder’s prior written authorization, you may not copy, upload, publish, mirror, transmit, redistribute, or otherwise make SID or any copy of its installers, executables, binaries, updates, release packages, documentation, or other distribution materials available through another repository, website, file-hosting service, or distribution channel.
 
-You may not present SID, whether modified or unmodified, as your own product, nor sell, sublicense, bundle, or distribute it to third parties.
+You may not represent SID, whether modified or unmodified, as your own product, nor distribute, sublicense, bundle, sell, or otherwise provide it to third parties.
 
-SOURCE CODE AND OWNERSHIP
+4. OWNERSHIP AND RESTRICTIONS
 
-SID is proprietary software. All rights not expressly granted in writing are reserved by the rights holder. This notice does not grant access to unpublished source code or permission to copy, modify, adapt, reverse engineer, decompile, or create derivative works from SID, except to the extent such restriction is prohibited by applicable law.
+SID is proprietary software. All rights not expressly granted under this license are reserved by the Rights Holder.
 
-ACCEPTABLE USE
+This license does not grant access to unpublished source code or authorize you to copy, modify, adapt, reverse engineer, decompile, or create derivative works of SID, except to the extent that a restriction is prohibited by applicable law.
 
-SID and its integrations may be used only on systems and networks owned by the user or for which the user has explicit authorization to conduct testing.
+5. ACCEPTABLE USE
 
-Any use of SID or its integrations, including workflows involving a Kali Linux virtual machine in VirtualBox, to attack, gain unauthorized access to, disrupt, or interfere with systems or networks outside an authorized testing environment is prohibited.
+You may use SID and its integrations only on systems and networks that you own or are expressly authorized to test.
 
-Kali Linux and VirtualBox are legitimate tools. Their installation or ordinary use is not, by itself, a violation. This condition addresses unauthorized activity performed using SID or its integrations.
+You must not use SID or its integrations to attack, obtain unauthorized access to, disrupt, or interfere with any system or network outside an authorized testing environment. This restriction also applies to workflows involving tools or environments such as Kali Linux and VirtualBox.
 
-LICENSE SUSPENSION AND REVOCATION
+Kali Linux and VirtualBox are legitimate tools. Installing or ordinarily using them does not, by itself, violate this license. This section governs unauthorized activity carried out using SID or its integrations.
 
-A substantiated violation of the applicable SID license is a material breach. Subject to the applicable license and governing law, the rights holder may suspend access or revoke the user's license. Following termination or revocation, the user must stop using SID and comply with any applicable return or deletion obligations. Nothing in this notice removes rights that cannot legally be waived or restricted.
+6. SUSPENSION AND REVOCATION
 
-THIRD-PARTY COMPONENTS
+A substantiated violation of this license may constitute a material breach. Subject to the applicable license terms and governing law, the Rights Holder may suspend access to SID or revoke the license.
 
-This notice does not change the licenses or terms applicable to third-party software, models, model weights, libraries, or other components included with or used by SID. Those components remain subject to their respective terms.
+Upon termination or revocation, you must cease using SID and comply with any applicable return or deletion obligations. Nothing in this license excludes or limits rights that cannot lawfully be waived or restricted.
 
-COMMERCIAL PERMISSION AND LICENSING CONTACT
+7. THIRD-PARTY COMPONENTS
 
-Any commercial use, resale, sublicensing, bundling, or redistribution requires prior written authorization from the rights holder. A request or conversation does not itself grant permission; authorization must be expressly provided in writing.
+Third-party software, models, model weights, libraries, and other components included with or used by SID remain subject to their respective licenses and terms. This license does not replace, modify, or expand those third-party permissions.
 
-For licensing requests, contact:
+8. COMMERCIAL PERMISSIONS AND CONTACT
+
+Any commercial use, resale, rental, sublicensing, bundling, or redistribution of SID requires the Rights Holder’s prior express written authorization. A request, discussion, or submission of an inquiry does not constitute permission. Authorization is valid only when expressly granted in writing by the Rights Holder.
+
+For licensing inquiries, contact:
+
 developers@devjosue.dev
 
-This notice describes the permissions granted for SID by its rights holder. It should be read together with any applicable end-user license agreement and third-party notices. If a separate written license expressly grants additional permissions, that written license controls to the extent of the grant.
+9. GOVERNING TERMS
+
+This license sets out the permissions granted by the Rights Holder for SID. It must be read together with any applicable end-user license agreement and third-party notices. Where a separate written license expressly grants additional permissions, that written license governs only to the extent of those additional permissions.
