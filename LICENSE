@@ -1,0 +1,60 @@
+SID PROPRIETARY LICENSE
+Version 1.0
+Copyright (c) 2026 Arwesome. All rights reserved.
+
+This license governs the use of Sovereign Intelligence Daemon (SID), including its installers, executable files, binaries, accompanying documentation, and other materials distributed by Arwesome ("SID").
+
+1. PERSONAL USE
+
+Subject to compliance with this license and any applicable activation or account requirements, Arwesome grants the individual who lawfully obtains SID from the official repository a limited, non-exclusive, non-transferable, revocable license to install and use SID for personal, private, non-commercial purposes.
+
+Personal use includes learning, evaluation, and private projects. Personal use does not include providing SID or its functionality as a paid service, using it on behalf of a business, or incorporating it into a commercial product or service.
+
+2. RESTRICTIONS
+
+Unless Arwesome has given prior written permission, you may not:
+
+- Sell, rent, lease, sublicense, commercially exploit, or otherwise monetize SID or any part of it.
+- Redistribute, publish, mirror, upload, transmit, or provide copies of SID, including installers, executables, binaries, updates, or release packages.
+- Bundle SID with another product or service, offer it as your own product, or distribute modified or unmodified copies.
+- Share, transfer, publish, or distribute license files, activation tokens, credentials, or other access materials.
+- Remove or alter copyright, ownership, license, or attribution notices.
+- Reverse engineer, decompile, or attempt to extract SID's source code, except to the extent such restriction is prohibited by applicable law.
+
+3. PERMITTED SHARING
+
+You may share only the URL of the official SID repository:
+
+https://github.com/Arwesome/SID
+
+Do not upload or share SID files through third-party file hosts, mirrors, personal repositories, or other distribution channels. Direct others to the official repository instead.
+
+4. NO TRANSFER OF OWNERSHIP
+
+SID is licensed, not sold. Arwesome retains all rights, title, and interest in SID and its proprietary components. This license does not grant access to unpublished source code or grant permission to copy, modify, create derivative works from, or redistribute that source code.
+
+5. THIRD-PARTY COMPONENTS
+
+SID may include or rely on third-party software and components. Those components remain subject to their respective licenses and notices. This license does not replace or override those terms.
+
+6. TERMINATION
+
+This license terminates automatically if you materially violate its terms. Upon termination, you must stop using SID and delete copies in your possession, except where retention is required by applicable law.
+
+7. DISCLAIMER AND LIMITATION
+
+To the maximum extent permitted by applicable law, SID is provided "AS IS", without warranties of any kind. Arwesome is not liable for indirect, incidental, special, or consequential damages arising from the use of SID, to the extent permitted by law.
+
+8. PERMISSION AND CONTACT
+
+Requests for commercial use, resale, redistribution, sublicensing, bundling, or any other use not expressly permitted by this license must be submitted to:
+
+developers@devjosue.dev
+
+No permission is granted unless it is expressly provided in writing by the rights holder.
+
+9. GOVERNING LAW
+
+This license is subject to applicable law. If any provision is found unenforceable, the remaining provisions will remain in effect to the extent permitted by law.
+
+By installing, accessing, or using SID, you acknowledge that you have read and agree to this license.
