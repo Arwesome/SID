@@ -75,6 +75,12 @@ Before installing:
 2. Check the system requirements for that version.
 3. Verify the SHA-256 checksum when one is provided.
 
+## Request early access
+
+SID access is currently provided by request. To try SID, send an email to **developers@devjosue.dev** with the subject `SID Trial Access Request`. Include a short introduction and mention that you would like to test SID.
+
+After reviewing your request, I will send you an individual trial license if access can be granted. A trial license is required to use the trial build and is subject to the applicable SID license terms.
+
 ## Help SID reach more people
 
 If you find SID interesting or useful:
