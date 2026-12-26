@@ -13,6 +13,10 @@ SID is an independently developed AI assistant for Windows, designed around loca
 
 > **Repository purpose:** discover SID, follow its development, find official downloads, and apply to collaborate. SID's private source code is not published here.
 
+<p align="center">
+  <img src="img/logo.jpeg" alt="SID logo" width="180">
+</p>
+
 ## What SID offers
 
 - Local inference with supported GGUF models.
@@ -22,6 +26,41 @@ SID is an independently developed AI assistant for Windows, designed around loca
 - CPU inference support; compatible CUDA hardware can provide acceleration.
 
 Features, supported models, and compatibility vary by release. The exact release notes take precedence over general documentation.
+
+## Screenshots
+
+Explore the SID interface and its current development through the screenshots below. All images are stored in the `img/` directory.
+
+<details>
+<summary>View all 23 screenshots</summary>
+
+<p align="center">
+  <img src="img/Captura%20de%20pantalla%202026-12-25%20231953.png" alt="SID screenshot 2026-12-25 231953" width="48%">
+  <img src="img/Captura%20de%20pantalla%202026-12-25%20232009.png" alt="SID screenshot 2026-12-25 232009" width="48%">
+  <img src="img/Captura%20de%20pantalla%202026-12-25%20232022.png" alt="SID screenshot 2026-12-25 232022" width="48%">
+  <img src="img/Captura%20de%20pantalla%202026-12-25%20232033.png" alt="SID screenshot 2026-12-25 232033" width="48%">
+  <img src="img/Captura%20de%20pantalla%202026-12-25%20232053.png" alt="SID screenshot 2026-12-25 232053" width="48%">
+  <img src="img/Captura%20de%20pantalla%202026-12-25%20232254.png" alt="SID screenshot 2026-12-25 232254" width="48%">
+  <img src="img/Captura%20de%20pantalla%202026-12-25%20232323.png" alt="SID screenshot 2026-12-25 232323" width="48%">
+  <img src="img/Captura%20de%20pantalla%202026-12-25%20232332.png" alt="SID screenshot 2026-12-25 232332" width="48%">
+  <img src="img/Captura%20de%20pantalla%202026-12-26%20125211.png" alt="SID screenshot 2026-12-26 125211" width="48%">
+  <img src="img/Captura%20de%20pantalla%202026-12-26%20125241.png" alt="SID screenshot 2026-12-26 125241" width="48%">
+  <img src="img/Captura%20de%20pantalla%202026-12-26%20125313.png" alt="SID screenshot 2026-12-26 125313" width="48%">
+  <img src="img/Captura%20de%20pantalla%202026-12-26%20125435.png" alt="SID screenshot 2026-12-26 125435" width="48%">
+  <img src="img/Captura%20de%20pantalla%202026-12-26%20125451.png" alt="SID screenshot 2026-12-26 125451" width="48%">
+  <img src="img/Captura%20de%20pantalla%202026-12-26%20125504.png" alt="SID screenshot 2026-12-26 125504" width="48%">
+  <img src="img/Captura%20de%20pantalla%202026-12-26%20125550.png" alt="SID screenshot 2026-12-26 125550" width="48%">
+  <img src="img/Captura%20de%20pantalla%202026-12-26%20125608.png" alt="SID screenshot 2026-12-26 125608" width="48%">
+  <img src="img/Captura%20de%20pantalla%202026-12-26%20125652.png" alt="SID screenshot 2026-12-26 125652" width="48%">
+  <img src="img/Captura%20de%20pantalla%202026-12-26%20125742.png" alt="SID screenshot 2026-12-26 125742" width="48%">
+  <img src="img/Captura%20de%20pantalla%202026-12-26%20125750.png" alt="SID screenshot 2026-12-26 125750" width="48%">
+  <img src="img/Captura%20de%20pantalla%202026-12-26%20130743.png" alt="SID screenshot 2026-12-26 130743" width="48%">
+  <img src="img/Captura%20de%20pantalla%202026-12-26%20130822.png" alt="SID screenshot 2026-12-26 130822" width="48%">
+  <img src="img/Captura%20de%20pantalla%202026-12-26%20130835.png" alt="SID screenshot 2026-12-26 130835" width="48%">
+  <img src="img/Captura%20de%20pantalla%202026-12-26%20131015.png" alt="SID screenshot 2026-12-26 131015" width="48%">
+</p>
+
+</details>
 
 ## Get SID
 
